@@ -57,6 +57,7 @@ nav:
   - Advanced:
       - Intro: advanced/intro.md
       - General Advice: advanced/general.md
+      - Execution: advanced/execution.md
   - Regions:
       - Intro: regions/intro.md
       - Deku Tree: regions/deku.md
