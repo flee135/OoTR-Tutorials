@@ -1,5 +1,6 @@
 site_name: OoTR Tutorials
 site_description: Ocarina of Time Randomizer tutorials.
+site_url: https://flee135.github.io/OoTR-Tutorials/
 
 theme:
   name: material
